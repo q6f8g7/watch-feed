@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "name": "腕上短视频",
+  "videos": [
+    { "id": "bunny", "title": "大雄兔", "subtitle": "Big Buck Bunny", "fps": 12, "frames": 121 },
+    { "id": "jellyfish", "title": "水母世界", "subtitle": "Jellyfish", "fps": 12, "frames": 121 },
+    { "id": "sintel", "title": "辛特尔", "subtitle": "Sintel", "fps": 12, "frames": 120 },
+    { "id": "demo", "title": "色彩样片", "subtitle": "Colorful demo", "fps": 12, "frames": 69 }
+  ]
+}
